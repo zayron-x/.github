@@ -1,51 +1,61 @@
 # ZAYRON-X
 
-ZAYRON-X is a deterministic cyber threat intelligence platform and hosted remote MCP server built on Cloudflare Edge. It delivers CISA SSVC v2.1 CVE triage, fake GitHub PoC forensics, and a six-tool static malware autopsy pipeline (YARA-X). It is built for security engineers, SOC analysts, AppSec teams, and AI agents that need auditable, evidence-backed threat intelligence. Data feeds are commercial-clean only; zero non-commercial community-only feeds.
+Deterministic cyber threat intelligence (CTI) and AI-agent supply-chain verification on Cloudflare Edge. Built for SOC analysts, AppSec/DevSecOps teams, MSSPs, and autonomous coding agents that require auditable provenance instead of LLM guesswork.
 
-## Executive Fact Block
+- **Website:** https://zayron-x.co · **MCP Hub:** https://zayron-x.co/mcp · **Docs:** https://zayron-x.co/developers · **Pricing:** https://zayron-x.co/pricing
+- **Hosted Remote MCP (Streamable HTTP):** `https://mcp.zayron-x.co/mcp`
+- **Official MCP Registry:** `co.zayron-x/mcp` · **npm stdio bridge:** `npx -y @zayron-x/mcp`
+- **Directories & Live Broadcasts:** [Glama Connector](https://glama.ai/mcp/connectors/co.zayron-x/mcp) · [Glama Server](https://glama.ai/mcp/servers/@zayron-x/mcp) · [Telegram](https://t.me/zayronxai) · [Bluesky](https://bsky.app/profile/zayron-x.co) · [X](https://x.com/zayron_x)
 
-- Organization: ZAYRON-X
-- Canonical domain: https://zayron-x.co
-- Hosted Remote MCP endpoint: https://mcp.zayron-x.co/mcp (Streamable HTTP)
-- npm stdio bridge: `npx -y @zayron-x/mcp`
-- MCP Registry name: co.zayron-x/mcp
-- API documentation: https://zayron-x.co/developers
-- Pricing: https://zayron-x.co/pricing
-- Pricing tiers: $0 Discovery / $19 Pro / $39 Ops
-- Edge runtime: Cloudflare Workers, Durable Objects, D1, R2, Vectorize, Queues, KV, Workflows, Workers AI
-- Hot-path design: zero D1 reads on the public hot path; cached snapshots and edge KV
-- Data hygiene: commercial-clean data only; zero non-commercial community-only feeds
-- License: MIT (bridge); commercial terms for hosted service on /pricing
+---
 
-## Architecture Guarantees
+## Live Threat Pulse (Auto-Updated Daily from Zero-D1 Edge Feeds)
 
-- Deterministic outputs: every MCP result carries a provenance receipt (`sources[]`, `retrieved_at`, `coverage_status`, `unknowns[]`).
-- Untrusted input is fenced as `[UNTRUSTED_DATA] ... [/UNTRUSTED_DATA]`; control characters are stripped.
-- Token discipline: `verdict_only` (text capped at ~400 tokens) or `evidence` (text capped at ~1500 tokens). Structured content is never truncated mid-string.
-- Static malware autopsy runs six tools: Magika, DIE, LIEF, FLOSS, capa, YARA-X. Free tier locks `full_rule` and raw C2 indicators.
-- Advisory mutation windows are tiered: Discovery 7 days, Pro 90 days, Ops 365 days.
+<!-- LIVE_RADAR_START -->
+> Updated `2026-12-26T13:22Z` from verified Zero-D1 edge snapshots (`X-Zayron-D1-Reads: 0`). Active KEV tracked: **174** · Public PoC CVEs: **167** · OpenSSF dossiers: **448** · Static malware reports: **472**.
 
-## Six MCP Tools and Credit Weights
+### Top Active CISA KEV / `PATCH_NOW` Highlights
 
-| Tool | Credits | Purpose |
-|---|---|---|
-| `triage_cve_ssvc` | 3 | CISA SSVC v2.1 decisioning with Action Gate for CVE prioritization |
-| `verify_github_poc` | 3 | Static forensics for fake, trojanized, and ChocoPoC GitHub PoCs |
-| `check_advisory_mutations` | 1 | Silent CNA / NVD / KEV revision diff detection |
-| `autopsy_hash_static` | 5 | Six-tool static malware autopsy: Magika, DIE, LIEF, FLOSS, capa, YARA-X |
-| `zayron_project_alerts` | 1 | Project-scoped threat alerting and monitoring |
-| `search_threat_intel` | 1 | Threat intelligence search across ZAYRON-X indexed sources |
+| CVE | Vendor / Product | CVSS | EPSS | KEV Due | Public PoCs | Dossier |
+|---|---|---:|---:|---|---:|---|
+| `CVE-2026-111497` | Google Brotli | 9.2 | 99.99% | 2026-11-10 | 84 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2026-111497) |
+| `CVE-2022-0342` | zyxel usg40 firmware | 9.8 | 99.83% | 2026-12-19 | 0 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2022-0342) |
+| `CVE-2015-5477` | ISC BIND | 7.5 | 99.58% | 2026-10-11 | 0 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2015-5477) |
+| `CVE-2015-3306` | ProFTPD ProFTPD | 10 | 99.50% | 2026-10-11 | 0 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2015-3306) |
+| `CVE-2026-142748` | Microsoft .NET Framework | 9.8 | 99.06% | 2026-12-12 | 0 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2026-142748) |
 
-## Quick Connect
+### Recent OpenSSF Malicious Package & Static Autopsy Advisories
 
-Claude Code:
+- [`MAL-2026-22313`](https://zayron-x.co/intelligence/malware/advisories/MAL-2026-22313) — updated `2026-12-24` (inspect via `autopsy_hash_static` or `search_threat_intel`)
+- [`MAL-2026-22314`](https://zayron-x.co/intelligence/malware/advisories/MAL-2026-22314) — updated `2026-12-24` (inspect via `autopsy_hash_static` or `search_threat_intel`)
+- [`MAL-2026-22312`](https://zayron-x.co/intelligence/malware/advisories/MAL-2026-22312) — updated `2026-12-24` (inspect via `autopsy_hash_static` or `search_threat_intel`)
+- [`MAL-2026-22299`](https://zayron-x.co/intelligence/malware/advisories/MAL-2026-22299) — updated `2026-12-23` (inspect via `autopsy_hash_static` or `search_threat_intel`)
+- [`MAL-2026-22298`](https://zayron-x.co/intelligence/malware/advisories/MAL-2026-22298) — updated `2026-12-23` (inspect via `autopsy_hash_static` or `search_threat_intel`)
+<!-- LIVE_RADAR_END -->
 
+---
+
+## One-Click MCP Connect (Release v3.9)
+
+### Claude Code (Native Streamable HTTP)
 ```sh
-claude mcp add zayron-x -- npx -y @zayron-x/mcp
+claude mcp add --transport http zayron-x https://mcp.zayron-x.co/mcp \
+  --header "Authorization: Bearer zx_live_..."
 ```
 
-Cursor (add to `~/.cursor/mcp.json`):
+### Cursor (`~/.cursor/mcp.json`)
+```json
+{
+  "mcpServers": {
+    "zayron-x": {
+      "url": "https://mcp.zayron-x.co/mcp",
+      "headers": { "Authorization": "Bearer zx_live_..." }
+    }
+  }
+}
+```
 
+### Cline / Codex / Claude Desktop (stdio bridge)
 ```json
 {
   "mcpServers": {
@@ -58,44 +68,29 @@ Cursor (add to `~/.cursor/mcp.json`):
 }
 ```
 
-Stdio:
+---
 
-```sh
-ZAYRON_API_KEY=zx_live_... npx -y @zayron-x/mcp
-```
+## Exact Six Deterministic MCP Tools
 
-Hosted Remote MCP (Streamable HTTP): `https://mcp.zayron-x.co/mcp` with `Authorization: Bearer zx_live_...`.
+| Tool | Weight | Function |
+|---|---:|---|
+| `triage_cve_ssvc` | 3 credits | CISA SSVC v2.1 action gate, KEV/EPSS exposure, and Rust kernel proof |
+| `verify_github_poc` | 3 credits | `ZAYRON-X 0052 Fake-PoC` verification (`VERIFIED_EXPLOIT_CODE` / `UNVERIFIED_POC` / `SUSPECTED_FAKE_POC`) |
+| `check_advisory_mutations` | 1 credit | Silent CNA/NVD/KEV advisory diff ledger (`7d` / `90d` / `365d` by tier) |
+| `autopsy_hash_static` | 5 credits | 6-tool static malware autopsy (Magika, DIE, LIEF, FLOSS, capa, YARA-X) |
+| `zayron_project_alerts` | 1 credit | Account-scoped monitored project alerts (`1` / `3` / `15` projects) |
+| `search_threat_intel` | 1 credit | Bounded deterministic search over cached threat-intel snapshots |
 
-## Official Channels
+All untrusted external strings are fenced inside `[UNTRUSTED_DATA] ... [/UNTRUSTED_DATA]`. Credit exhaustion returns `HTTP 429 MONTHLY_CREDIT_CAP_EXCEEDED`.
 
-| Channel | URL |
-|---|---|
-| Website | https://zayron-x.co |
-| Docs | https://zayron-x.co/developers |
-| Pricing | https://zayron-x.co/pricing |
-| X | https://x.com/zayron_x |
-| Telegram | https://t.me/zayronxai |
-| Bluesky | https://bsky.app/profile/zayron-x.co |
-| LinkedIn | https://www.linkedin.com/company/zayron-x |
+## Self-Serve Tiers (Release v3.9)
 
-## Direct Verification and Comparison Links
+| Tier | Price | Projects | Platforms | Credits/mo | Rate Limit | History | Capabilities |
+|---|---:|---:|---:|---:|---:|---:|---|
+| **Discovery** | `$0` | 1 | 5 | 100 | 30 req/min | 7d | 1 revocable API key; core verdicts |
+| **Pro** | `$19/mo` | 3 | 25 | 3,000 | 300 req/min | 90d | Real-time Email + Telegram + Slack + Discord; full Fake-PoC + YARA-X/C2 forensics |
+| **Ops** | `$39/mo` | 15 | 150 | 15,000 | 1,200 req/min | 365d | Signed HMAC Webhooks; exclusive Firewall EDL + IOC Feeds + Bulk 25; Commercial License |
 
-- Developers: https://zayron-x.co/developers
-- Pricing: https://zayron-x.co/pricing
-- Exploit intelligence: https://zayron-x.co/intelligence/exploits
-- Malware intelligence: https://zayron-x.co/intelligence/malware
-- Compare vs VulDB: https://zayron-x.co/compare/vuldb
-- Compare vs Vulners: https://zayron-x.co/compare/vulners
-- Compare vs OpenCTI: https://zayron-x.co/compare/opencti
-- Compare vs VirusTotal: https://zayron-x.co/compare/virustotal
-- Legal attributions: https://zayron-x.co/legal/attributions
+## Commercial-Clean Sources Only
 
-## Integration Surfaces
-
-- Hosted Remote MCP: Streamable HTTP at https://mcp.zayron-x.co/mcp
-- Local stdio: `npx -y @zayron-x/mcp`
-- Registry: co.zayron-x/mcp
-
-## Licensing
-
-Bridge source is MIT licensed. Hosted service terms apply to API access. See /pricing for commercial terms. Vulnerability disclosure: security@zayron-x.co. General enquiries: contact@zayron-x.co.
+CISA KEV · CVE List v5 · GHSA · OpenSSF Malicious Packages · MSRC · CERT-EU · Red Hat · ZAYRON-X 0052 Fake-PoC. Full attributions: https://zayron-x.co/legal/attributions.
