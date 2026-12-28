@@ -12,7 +12,7 @@ Deterministic cyber threat intelligence (CTI) and AI-agent supply-chain verifica
 ## Live Threat Pulse (Auto-Updated Daily from Zero-D1 Edge Feeds)
 
 <!-- LIVE_RADAR_START -->
-> Updated `2026-12-27T13:04Z` from verified Zero-D1 edge snapshots (`X-Zayron-D1-Reads: 0`). Active KEV tracked: **174** · Public PoC CVEs: **167** · OpenSSF dossiers: **463** · Static malware reports: **487**.
+> Updated `2026-12-28T16:26Z` from verified Zero-D1 edge snapshots (`X-Zayron-D1-Reads: 0`). Active KEV tracked: **174** · Public PoC CVEs: **193** · OpenSSF dossiers: **478** · Static malware reports: **512**.
 
 ### Top Active CISA KEV / `PATCH_NOW` Highlights
 
@@ -22,7 +22,7 @@ Deterministic cyber threat intelligence (CTI) and AI-agent supply-chain verifica
 | `CVE-2022-0342` | zyxel usg40 firmware | 9.8 | 99.83% | 2026-12-19 | 0 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2022-0342) |
 | `CVE-2015-5477` | ISC BIND | 7.5 | 99.58% | 2026-10-11 | 0 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2015-5477) |
 | `CVE-2015-3306` | ProFTPD ProFTPD | 10 | 99.50% | 2026-10-11 | 0 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2015-3306) |
-| `CVE-2026-142748` | Microsoft .NET Framework | 9.8 | 99.06% | 2026-12-12 | 0 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2026-142748) |
+| `CVE-2026-142748` | Microsoft .NET Framework | 9.8 | 99.06% | 2026-12-12 | 2 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2026-142748) |
 
 ### Recent OpenSSF Malicious Package & Static Autopsy Advisories
 
