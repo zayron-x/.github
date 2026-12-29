@@ -12,7 +12,7 @@ Deterministic cyber threat intelligence (CTI) and AI-agent supply-chain verifica
 ## Live Threat Pulse (Auto-Updated Daily from Zero-D1 Edge Feeds)
 
 <!-- LIVE_RADAR_START -->
-> Updated `2026-12-28T16:26Z` from verified Zero-D1 edge snapshots (`X-Zayron-D1-Reads: 0`). Active KEV tracked: **174** · Public PoC CVEs: **193** · OpenSSF dossiers: **478** · Static malware reports: **512**.
+> Updated `2026-12-29T14:55Z` from verified Zero-D1 edge snapshots (`X-Zayron-D1-Reads: 0`). Active KEV tracked: **177** · Public PoC CVEs: **200** · OpenSSF dossiers: **493** · Static malware reports: **527**.
 
 ### Top Active CISA KEV / `PATCH_NOW` Highlights
 
