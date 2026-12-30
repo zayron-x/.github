@@ -12,25 +12,25 @@ Deterministic cyber threat intelligence (CTI) and AI-agent supply-chain verifica
 ## Live Threat Pulse (Auto-Updated Daily from Zero-D1 Edge Feeds)
 
 <!-- LIVE_RADAR_START -->
-> Updated `2026-12-29T14:55Z` from verified Zero-D1 edge snapshots (`X-Zayron-D1-Reads: 0`). Active KEV tracked: **177** · Public PoC CVEs: **200** · OpenSSF dossiers: **493** · Static malware reports: **527**.
+> Updated `2026-12-30T14:10Z` from verified Zero-D1 edge snapshots (`X-Zayron-D1-Reads: 0`). Active KEV tracked: **181** · Public PoC CVEs: **211** · OpenSSF dossiers: **505** · Static malware reports: **539**.
 
 ### Top Active CISA KEV / `PATCH_NOW` Highlights
 
 | CVE | Vendor / Product | CVSS | EPSS | KEV Due | Public PoCs | Dossier |
 |---|---|---:|---:|---|---:|---|
-| `CVE-2026-111497` | Google Brotli | 9.2 | 99.99% | 2026-11-10 | 84 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2026-111497) |
-| `CVE-2022-0342` | zyxel usg40 firmware | 9.8 | 99.83% | 2026-12-19 | 0 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2022-0342) |
-| `CVE-2015-5477` | ISC BIND | 7.5 | 99.58% | 2026-10-11 | 0 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2015-5477) |
-| `CVE-2015-3306` | ProFTPD ProFTPD | 10 | 99.50% | 2026-10-11 | 0 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2015-3306) |
-| `CVE-2026-142748` | Microsoft .NET Framework | 9.8 | 99.06% | 2026-12-12 | 2 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2026-142748) |
+| `CVE-2026-109618` | PHP Group PHP | 9.2 | 100.00% | 2026-10-29 | 224 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2026-109618) |
+| `CVE-2026-109619` | PHP Group PHP | 9.2 | 100.00% | 2026-10-29 | 31 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2026-109619) |
+| `CVE-2026-111497` | Google Brotli | 9.2 | 100.00% | 2026-11-10 | 84 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2026-111497) |
+| `CVE-2022-0342` | zyxel usg40 firmware | 9.8 | 99.84% | 2026-12-19 | 0 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2022-0342) |
+| `CVE-2026-142748` | Microsoft .NET Framework | 9.8 | 99.84% | 2026-12-12 | 2 | [Inspect](https://zayron-x.co/intelligence/vulnerabilities/CVE-2026-142748) |
 
 ### Recent OpenSSF Malicious Package & Static Autopsy Advisories
 
+- [`MAL-2026-22467`](https://zayron-x.co/intelligence/malware/advisories/MAL-2026-22467) — updated `2026-12-29` (inspect via `autopsy_hash_static` or `search_threat_intel`)
 - [`MAL-2026-22313`](https://zayron-x.co/intelligence/malware/advisories/MAL-2026-22313) — updated `2026-12-24` (inspect via `autopsy_hash_static` or `search_threat_intel`)
 - [`MAL-2026-22314`](https://zayron-x.co/intelligence/malware/advisories/MAL-2026-22314) — updated `2026-12-24` (inspect via `autopsy_hash_static` or `search_threat_intel`)
 - [`MAL-2026-22312`](https://zayron-x.co/intelligence/malware/advisories/MAL-2026-22312) — updated `2026-12-24` (inspect via `autopsy_hash_static` or `search_threat_intel`)
 - [`MAL-2026-22299`](https://zayron-x.co/intelligence/malware/advisories/MAL-2026-22299) — updated `2026-12-23` (inspect via `autopsy_hash_static` or `search_threat_intel`)
-- [`MAL-2026-22298`](https://zayron-x.co/intelligence/malware/advisories/MAL-2026-22298) — updated `2026-12-23` (inspect via `autopsy_hash_static` or `search_threat_intel`)
 <!-- LIVE_RADAR_END -->
 
 ---
